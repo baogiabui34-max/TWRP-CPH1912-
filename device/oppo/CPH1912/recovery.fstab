@@ -1,0 +1,3 @@
+# OPPO A5s CPH1912 recovery fstab — intentionally incomplete.
+# Do not flash/build a recovery using this file until entries are populated
+# from the exact CPH1912 scatter, stock fstab and live partition mapping.
