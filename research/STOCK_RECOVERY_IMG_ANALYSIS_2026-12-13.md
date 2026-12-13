@@ -25,7 +25,7 @@ Parsed as an Android legacy boot image header (version 0 layout):
 | Tags address | `0x54000000` |
 | Page size | 2048 |
 | DT size field | 0 |
-| Product name field | empty |
+| OS version field | `0` |\n| Product name field | empty |
 | Command line | `bootopt=64S3,32N2,64N2 buildvariant=user` |
 
 Calculated image layout:
